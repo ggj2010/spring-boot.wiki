@@ -6,8 +6,11 @@
 1. 支持properties和yml两种方式进行配置，yml的方便谁用谁知道。
 2.@ConfigurationProperties(prefix="db") 注解对属性值的获取。
 举个例子，假如我们配置项配置了db.url=**,db.username=**,代码里面获取一般都是
+
 `  @Value("${db.url}")
-    private String url;`
+    private String url;
+`
+
 如果配置多或者配置的前缀多了的话，那么就很烦了，使用ConfigurationProperties的好处就是，我们可以定义一个@Component，用来获取所有的配置项内容。
 `@Component
 @Configuration
