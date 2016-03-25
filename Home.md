@@ -26,8 +26,9 @@
 3. spring.profiles的功能。
 一般项目都有开发环境和生产环境，也就是有两套配置文件，按照以前的模式一般都是定义两个目录，然后在各自的目录下面定义配置文件内容，打包的时候根据  -P dev 命令指定不同的profile。springboot提供了一种新的途径
 我们定义了两个配置文件
-**application-dev.yml**
-**application-test.yml**
+```application-dev.yml
+   application-test.yml
+```
 spring.profiles.active=dev 也就是指定了application-dev.yml这个配置文件起作用，我们还可以将active={?}改成动态的值，从poml里面获取profie的值，这样打包的时候自己加参数就可以了。具体内容可以参考博客：[http://blog.csdn.net/ggjlvzjy/article/details/50698737](http://blog.csdn.net/ggjlvzjy/article/details/50698737)
 ## 日志
 http://blog.csdn.net/ggjlvzjy/article/details/50972139
